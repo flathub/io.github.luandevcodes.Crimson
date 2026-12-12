@@ -2,4 +2,4 @@
 # flatpak-pip-generator -r requirements.txt --yaml --checker-data --runtime=org.kde.Sdk//6.11 --prefer-wheels=pillow
 
 pillow
-yt-dlp
+yt-dlp[default]
