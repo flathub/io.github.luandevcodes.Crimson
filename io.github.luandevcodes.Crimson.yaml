@@ -30,13 +30,43 @@ cleanup-commands:
 modules:
   - python3-requirements.yaml
 
+  - name: deno
+    buildsystem: simple
+    build-commands:
+      - install -Dm755 deno ${FLATPAK_DEST}/bin/deno
+    sources:
+      - type: archive
+        url: https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-unknown-linux-gnu.zip
+        sha256: 96d071a7efe3104f3aab665ea4cfd7be8268a9b0e1ecdb4648b0108da91dd909
+        strip-components: 0
+        only-arches:
+          - x86_64
+        x-checker-data:
+          type: json
+          url: https://api.github.com/repos/denoland/deno/releases/latest
+          version-query: '.tag_name | sub("^v"; "")'
+          url-query: '.assets[] | select(.name == "deno-x86_64-unknown-linux-gnu.zip") | .browser_download_url'
+          timestamp-query: .published_at
+      - type: archive
+        url: https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-unknown-linux-gnu.zip
+        sha256: 038787cef2029b4c8260abfea17bbfd7b7af2d62e023d4d629d0006848c36df1
+        strip-components: 0
+        only-arches:
+          - aarch64
+        x-checker-data:
+          type: json
+          url: https://api.github.com/repos/denoland/deno/releases/latest
+          version-query: '.tag_name | sub("^v"; "")'
+          url-query: '.assets[] | select(.name == "deno-aarch64-unknown-linux-gnu.zip") | .browser_download_url'
+          timestamp-query: .published_at
+
   - name: crimson
     buildsystem: meson
     sources:
       - type: git
         url: https://github.com/LuanDevCodes/Crimson.git
-        tag: V.4.3.0
-        commit: 4004d949898c19a821d310b579d82573da59a287
+        tag: V.4.4.0
+        commit: 5a1b674d94dd962cc6d6ab351b44a8558fdf96cf
         x-checker-data:
           type: git
           tag-pattern: ^V\.([\d.]+)$
