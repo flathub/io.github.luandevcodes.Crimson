@@ -65,8 +65,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/LuanDevCodes/Crimson.git
-        tag: V.4.4.0
-        commit: 5a1b674d94dd962cc6d6ab351b44a8558fdf96cf
+        tag: V.4.5.0
+        commit: 8fb39d250f379ae0a5e6a7ecaf3b24dcc022ccf8
         x-checker-data:
           type: git
           tag-pattern: ^V\.([\d.]+)$
