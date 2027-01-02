@@ -10,8 +10,8 @@ modules:
         --prefix=${FLATPAK_DEST} "pillow" --no-build-isolation
     sources:
       - type: file
-        url: https://files.pythonhosted.org/packages/ef/fe/f5cdaa2d1c4086e757430f368c271a58ee29cfe7378e7ae7b9d964015c25/pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
-        sha256: 5f56499c1a74d2b862beb0c33b8016f99d095858455df9d21583bbbc1c15b582
+        url: https://files.pythonhosted.org/packages/36/58/2c4255cc23760a45f76ab61c8b32f44017e14a30ec2ba61f8d8db475a6d4/pillow-13.1.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+        sha256: 1c15209a9b4597e39a83f3a125ffc84cb093b616e34ecd219cd42a37b250e626
         only-arches:
           - x86_64
         x-checker-data:
@@ -19,8 +19,8 @@ modules:
           name: pillow
           packagetype: bdist_wheel
       - type: file
-        url: https://files.pythonhosted.org/packages/fb/3c/cd0770e96d20bfd990db024bcbd43897ff3e88da1f4782cf90ea231b1d4f/pillow-13.0.0-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
-        sha256: 19b66ca0a4d25cc0200b381ce824c7ea090db61427315e73cfb05dbf1b35c369
+        url: https://files.pythonhosted.org/packages/72/34/0cff5289e81977df8a93743361e3f6bdacb755eb75603795d9fe349cb820/pillow-13.1.0-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
+        sha256: 92584291f53571d0d4252c0eb724a04762b7c89c710ee3c58b14dd1cc73373ff
         only-arches:
           - aarch64
         x-checker-data:
